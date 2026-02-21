@@ -40,6 +40,9 @@ function App() {
     </SafeAreaProvider>
   );
 }
+
+
+
 const styles = StyleSheet.create({
 
 });
